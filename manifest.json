@@ -1,0 +1,113 @@
+{
+  "version": "2026-12-18",
+  "tagsVersion": "3-056876b6c2e20e5d35dde16b5119f5895f4c51d8274f998996ab8df21a5ae4fd",
+  "generatedAt": "2026-12-18T21:47:03.263Z",
+  "tagsCards": 120021,
+  "lightIndexCards": 120307,
+  "pricesCards": 107521,
+  "pricesTotal": 115222,
+  "sources": {
+    "scryfall": {
+      "ok": true,
+      "cards": 120307
+    },
+    "mtgjson": {
+      "ok": true,
+      "cards": 38972
+    },
+    "mtgjsonPrices": {
+      "ok": true,
+      "entries": 115222
+    },
+    "manapool": {
+      "ok": true,
+      "inStock": 104009,
+      "linked": 104009
+    },
+    "cardkingdom": {
+      "ok": true,
+      "products": 154816,
+      "uniqueIds": 100985,
+      "priced": 100966,
+      "linked": 100966
+    },
+    "oracleTags": {
+      "ok": true,
+      "cards": 116061
+    },
+    "artTags": {
+      "ok": true,
+      "cards": 119222
+    }
+  },
+  "pricing": {
+    "vendors": {
+      "tcgplayer": {
+        "primary": "mtgjson",
+        "mtgjson": 0,
+        "scryfall": 968,
+        "manapool": 0,
+        "cardkingdom": 0,
+        "carriedOver": 0,
+        "priced": 102461
+      },
+      "cardmarket": {
+        "primary": "mtgjson",
+        "mtgjson": 0,
+        "scryfall": 22,
+        "manapool": 0,
+        "cardkingdom": 0,
+        "carriedOver": 0,
+        "priced": 102691
+      },
+      "cardkingdom": {
+        "primary": "cardkingdom-api",
+        "mtgjson": 0,
+        "scryfall": 0,
+        "manapool": 0,
+        "cardkingdom": 0,
+        "carriedOver": 0,
+        "priced": 100966
+      },
+      "manapool": {
+        "primary": "manapool-api",
+        "mtgjson": 0,
+        "scryfall": 0,
+        "manapool": 0,
+        "cardkingdom": 0,
+        "carriedOver": 0,
+        "priced": 102921
+      }
+    },
+    "carriedOver": []
+  },
+  "storeHomeUrls": {
+    "tcgplayer": "https://www.tcgplayer.com",
+    "cardmarket": "https://www.cardmarket.com",
+    "cardkingdom": "https://www.cardkingdom.com",
+    "manapool": "https://manapool.com"
+  },
+  "manapool": {
+    "inStockFromApi": 104009,
+    "linkedInLightIndex": 104009
+  },
+  "cardkingdom": {
+    "productsParsed": 154816,
+    "uniqueScryfallIds": 100985,
+    "linkedInLightIndex": 100966,
+    "foilLinkedInLightIndex": 64760,
+    "pricedCards": 100966,
+    "sealedSkipped": 653,
+    "updatedAt": "2026-12-18 13:08:50"
+  },
+  "tags": {
+    "oracle": {
+      "cards": 116061,
+      "updatedAt": "2026-12-18T10:01:11.992+00:00"
+    },
+    "art": {
+      "cards": 119222,
+      "updatedAt": "2026-12-18T10:01:11.992+00:00"
+    }
+  }
+}
